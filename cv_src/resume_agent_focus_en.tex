@@ -16,7 +16,7 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-2pt}\titlerule]
-\titlespacing*{\section}{0pt}{6pt}{4.5pt}
+\titlespacing*{\section}{0pt}{5pt}{4pt}
 
 \newcommand{\entry}[2]{%
   \begin{tabularx}{\textwidth}{@{}Xr@{}}\textbf{#1} & {\color{muted}#2}\end{tabularx}%
@@ -63,6 +63,7 @@
 \begin{tabularx}{\textwidth}{@{}Xr@{}}
 \textbf{CUHK} PhD in CSE; supervised by Prof. Tsung-Yi Ho \href{https://www.cse.cuhk.edu.hk/people/faculty/tsung-yi-ho/}{[link]}; full studentship & {\color{muted}Aug 2024--Jul 2028 (exp.)}\\
 \multicolumn{2}{@{}l@{}}{\textbf{Honors}: First Prize, \href{https://www.iccconf.cn/}{Chiplet Competition (3rd edition)}, Shanghai, 2026; \href{https://2025.iccconf.cn/}{2nd edition}, Wuhan, 2025.}\\
+\multicolumn{2}{@{}l@{}}{\phantom{\textbf{Honors}: }Most Popular Poster, IEEE ICCD 2026 Student Research Forum; Second Prize, EDA Elite Challenge, 2026.}\\
 \textbf{HUST} BEng in Computer Science and Technology; GPA 3.93/4.00; National Scholarship & {\color{muted}2020--2024}
 \end{tabularx}\par
 }
@@ -83,7 +84,7 @@
 \end{minipage}\hfill
 \begin{minipage}[t]{\dimexpr0.715\textwidth-10pt\relax}
 \vspace{0pt}
-{\small \textbf{AgenticECO} \href{https://arxiv.org/abs/2608.03738}{[paper]} \href{https://anonymous.4open.science/r/AgenticECO}{[code]} Built autonomous 3D chip repair agents that inspect layouts, diagnose defects, and generate local fixes from visual evidence and tool reports. Verification feedback guides queries, candidate selection, and repair revision. Localized routing, independent checks, and automatic rollback preserve existing designs during iteration.\par}
+{\small \textbf{AgenticECO} (AAAI 2027) \href{https://arxiv.org/abs/2608.03738}{[paper]} \href{https://github.com/shuoren-mike/AgenticECO}{[code]} Built autonomous 3D chip repair agents that inspect layouts, diagnose defects, and generate local fixes from visual evidence and tool reports. Verification feedback guides queries, candidate selection, and repair revision. Localized routing, independent checks, and automatic rollback preserve existing designs during iteration.\par}
 \end{minipage}\par
 \projectseparator
 \noindent\begin{minipage}[t]{0.285\textwidth}
@@ -100,10 +101,11 @@
 {\small
 {\color{accent}\textbf{Physical Design}}\quad
 \textbf{Partitioning-Free 3D-IC Floorplanning} (ASP-DAC 2026) \href{https://flians.github.io/pdf/3DFloorplan.pdf}{[paper]} \href{https://arxiv.org/abs/2609.13157}{[journal version]}: Formulated connectivity and physical constraints as optimization models; implemented 3D global placement, die assignment, and in-die refinement.
+\textbf{ReSynP3D} (DATE 2027) \href{https://arxiv.org/abs/2611.39504}{[paper]} \href{https://github.com/shuoren-mike/ReSynP3D}{[code]}: Integrated cross-tier logic resynthesis and tier repartitioning into 3D placement iterations.
 \textbf{Rect3D} \href{https://arxiv.org/abs/2609.18946}{[paper]}: Implemented gradient optimization and grid legalization to turn continuous solutions into connected, overlap-free rectilinear layouts, jointly designing block shapes and die assignments.\par
 \vspace{3pt}
 {\color{accent}\textbf{Shift-Left Design Exploration}}\quad
-\textbf{CLIP-3D} \href{https://arxiv.org/abs/2607.12788}{[paper]}: Connected architecture simulation, physical layout, and thermal analysis, feeding layout delay and temperature back into performance evaluation for early architecture selection. Featured as a 3D-IC case study in an IDAS 2026 keynote.
+\textbf{CLIP-3D} (IEEE TCAD) \href{https://arxiv.org/abs/2607.12788}{[paper]}: Connected architecture simulation, physical layout, and thermal analysis, feeding layout delay and temperature back into performance evaluation for early architecture selection. Featured as a 3D-IC case study in an IDAS 2026 keynote.
 \textbf{Chiplet3D} \href{https://arxiv.org/abs/2607.09742}{[paper]}: Embedded pin geometry and fast thermal models in integer programming to search chiplet positions, orientations, and die assignments; validated results with independent thermal simulation for early interconnect and thermal optimization.\par
 }
 

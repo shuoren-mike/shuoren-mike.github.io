@@ -280,21 +280,47 @@
     <div class="card">
       <div class="fig"><img src="assets/fig_agenticeco.png" alt="AgenticECO framework"></div>
       <div class="body">
-        <span class="venue">Preprint 2026</span>
-        <h3>AgenticECO: Failure-Conditioned Agentic Repair for Post-Route ECO</h3>
-        <p>Formulates post-route ECO for 3D-IC design as failure-conditioned agentic repair. Typed timing, routing, layout and violation evidence drives deterministic repair programs executed outside the LLM, and every edit must pass immutable DRC, timing, equivalence and preservation gates.</p>
+        <span class="venue">AAAI 2027</span>
+        <h3>AgenticECO: An Agentic Framework for ECO on 3D Integrated Circuits</h3>
+        <p>An evidence-gated, tool-using multi-agent workflow for post-route ECO on hybrid-bonded 3D ICs, paired with EcoRoute, a minimal-disturbance routing layer that keeps every repair attributable to its edit. Across nine matched defect cases under identical budgets, it clears seven, versus two each for full reroute and stock repair.</p>
         <div class="tags">
           <a href="https://arxiv.org/abs/2608.03738">Paper</a>
-          <a href="https://anonymous.4open.science/r/AgenticECO">Code</a>
+          <a href="https://github.com/shuoren-mike/AgenticECO">Code</a>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <div class="fig"><img src="assets/fig_3dfloorplan.png" alt="Partitioning-free 3D-IC floorplan framework"></div>
+      <div class="fig"><img src="assets/fig_resynp3d.png" alt="ReSynP3D workflow"></div>
+      <div class="body">
+        <span class="venue">DATE 2027</span>
+        <h3>ReSynP3D: Bridging Logic Resynthesis and Tier Repartitioning during 3D IC Placement Optimization</h3>
+        <p>A timing-driven cross-tier logic resynthesis stage that runs between placement iterations of a face-to-face 3D IC flow. It extracts timing-critical regions, restructures them under placement-derived boundary timing, and repartitions the new cells across tiers by criticality. Raises post-route effective frequency by 9.1% on average and up to 34.2% over Pin-3D across 16 cases.</p>
+        <div class="tags">
+          <a href="https://arxiv.org/abs/2611.39504">Paper</a>
+          <a href="https://github.com/shuoren-mike/ReSynP3D">Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="fig"><img src="assets/fig_clip3d.png" alt="CLIP-3D framework"></div>
+      <div class="body">
+        <span class="venue">IEEE TCAD</span>
+        <h3>CLIP-3D: Closed-Loop Evaluation of Performance and Physical Constraints for 3D ICs</h3>
+        <p>A shift-left architecture-to-physical evaluation flow that gives every candidate architecture its own thermal-aware 3D floorplan, searched with a closed-form sustainable-frequency model. Across six workloads, it improves geometric-mean delivered throughput by 40.9% over IPC-first selection and 7.8% over fixed-floorplan evaluation.</p>
+        <div class="tags">
+          <a href="https://arxiv.org/abs/2607.12788">Paper</a>
+          <a href="https://github.com/shuoren-mike/Clip3D">Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="fig"><img src="assets/fig_3dfloorplan.png" alt="Partitioning-free 3D-IC floorplanning framework"></div>
       <div class="body">
         <span class="venue">ASP-DAC 2026</span>
-        <h3>Partitioning-free 3D-IC Floorplan</h3>
+        <h3>Partitioning-free 3D-IC Floorplanning</h3>
         <p>Removes the up-front netlist partitioning step: connectivity and physical constraints become one optimization model, solved through 3D global placement, die assignment and in-die refinement.</p>
         <div class="tags">
           <a href="https://flians.github.io/pdf/3DFloorplan.pdf">Paper</a>
@@ -305,21 +331,11 @@
     </div>
 
     <div class="card">
-      <div class="fig"><img src="assets/fig_clip3d.png" alt="CLIP-3D framework"></div>
-      <div class="body">
-        <span class="venue">Preprint 2026</span>
-        <h3>CLIP-3D: Architecture-level Shift-left in 3D-IC Design</h3>
-        <p>Connects gem5, McPAT, CACTI, HotSpot and analytical 3D floorplanning to expose floorplan-driven thermal, wire and cache effects during architecture exploration. Improves realized BIPS by 13.75% on average across thermally binding configurations.</p>
-        <div class="tags"><a href="https://arxiv.org/abs/2607.12788">Paper</a></div>
-      </div>
-    </div>
-
-    <div class="card">
       <div class="fig"><img src="assets/fig_chiplet3d.png" alt="Chiplet3D framework"></div>
       <div class="body">
         <span class="venue">Preprint 2026</span>
-        <h3>Chiplet3D: Pin- and Thermal-Aware 3D Chiplet Floorplanning</h3>
-        <p>Embeds exact pin transformations and a convolutional 3D thermal field inside a MILP floorplanner to co-optimize wirelength and temperature. Cuts wirelength by 39–43% and peak temperature by up to 45.9 °C versus prior baselines.</p>
+        <h3>Chiplet3D: Performance- and Thermal-Aware Floorplanning for 3D Chiplet Design</h3>
+        <p>Jointly targets workload completion time and peak temperature when choosing chiplet positions, die assignments and orientations. A program-order performance model and a thermal convolution model guide a hybrid search with MILP subproblems, improving workload performance by up to 42% and lowering peak temperature by up to 18.1 °C.</p>
         <div class="tags"><a href="https://arxiv.org/abs/2607.09742">Paper</a></div>
       </div>
     </div>
@@ -338,7 +354,7 @@
       <div class="fig"><img src="assets/fig_rect3d.png" alt="3D-IC rectilinear floorplanning flow"></div>
       <div class="body">
         <span class="venue">Preprint 2026</span>
-        <h3>Rect3D: 3D-IC Rectilinear Floorplanning</h3>
+        <h3>Rect3D: A Unified Analytical Framework for 3D-IC Rectilinear Floorplanning</h3>
         <p>Combines gradient optimization with grid legalization to turn continuous solutions into connected, overlap-free rectilinear layouts, jointly designing block shapes and die assignments.</p>
         <div class="tags"><a href="https://arxiv.org/abs/2609.18946">Paper</a></div>
       </div>
@@ -358,10 +374,28 @@
       <span class="lnk"><a href="https://arxiv.org/abs/2607.04758">paper</a><a href="https://github.com/shuoren-mike/AgenticPD">code</a></span>
     </li>
     <li>
-      <span class="title">Partitioning-free 3D-IC Floorplan.</span><br>
+      <span class="title">AgenticECO: An Agentic Framework for ECO on 3D Integrated Circuits.</span><br>
+      <span class="me">Shuo Ren</span>, et al.
+      <span class="venue">AAAI Conference on Artificial Intelligence (AAAI), 2027.</span><br>
+      <span class="lnk"><a href="https://arxiv.org/abs/2608.03738">paper</a><a href="https://github.com/shuoren-mike/AgenticECO">code</a></span>
+    </li>
+    <li>
+      <span class="title">ReSynP3D: Bridging Logic Resynthesis and Tier Repartitioning during 3D IC Placement Optimization.</span><br>
+      <span class="me">Shuo Ren</span>, et al.
+      <span class="venue">Design, Automation and Test in Europe Conference (DATE), 2027.</span><br>
+      <span class="lnk"><a href="https://arxiv.org/abs/2611.39504">paper</a><a href="https://github.com/shuoren-mike/ReSynP3D">code</a></span>
+    </li>
+    <li>
+      <span class="title">CLIP-3D: Closed-Loop Evaluation of Performance and Physical Constraints for 3D ICs.</span><br>
+      <span class="me">Shuo Ren</span>, et al.
+      <span class="venue">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), to appear.</span><br>
+      <span class="lnk"><a href="https://arxiv.org/abs/2607.12788">paper</a><a href="https://github.com/shuoren-mike/Clip3D">code</a></span>
+    </li>
+    <li>
+      <span class="title">Partitioning-free 3D-IC Floorplanning.</span><br>
       <span class="me">Shuo Ren</span>, et al.
       <span class="venue">Asia and South Pacific Design Automation Conference (ASP-DAC), 2026.</span><br>
-      <span class="lnk"><a href="https://flians.github.io/pdf/3DFloorplan.pdf">paper</a><a href="https://arxiv.org/abs/2609.13157">journal version</a><a href="https://www.cse.cuhk.edu.hk/~byu/papers/C307-ASPDAC2026-3DFloorplan-slides.pdf">slides</a></span>
+      <span class="lnk"><a href="https://flians.github.io/pdf/3DFloorplan.pdf">paper</a><a href="https://doi.org/10.1109/ASP-DAC66049.2026.11420430">doi</a><a href="https://arxiv.org/abs/2609.13157">journal version</a><a href="https://www.cse.cuhk.edu.hk/~byu/papers/C307-ASPDAC2026-3DFloorplan-slides.pdf">slides</a></span>
     </li>
     <li>
       <span class="title">Expert-level Leaf Cell Layout Generation via Preference-Optimized LLM.</span><br>
@@ -375,25 +409,13 @@
       <span class="lnk"><a href="https://flians.github.io/publication/glsvlsi26/">page</a></span>
     </li>
     <li>
-      <span class="title">AgenticECO: Failure-Conditioned Agentic Repair for Post-Route ECO in 3D-IC Design.</span><br>
-      <span class="me">Shuo Ren</span>, et al.
-      <span class="venue">Preprint, 2026.</span><br>
-      <span class="lnk"><a href="https://arxiv.org/abs/2608.03738">paper</a><a href="https://anonymous.4open.science/r/AgenticECO">code</a></span>
-    </li>
-    <li>
-      <span class="title">Rect3D: 3D-IC Rectilinear Floorplanning.</span><br>
+      <span class="title">Rect3D: A Unified Analytical Framework for 3D-IC Rectilinear Floorplanning.</span><br>
       <span class="me">Shuo Ren</span>, et al.
       <span class="venue">Preprint, 2026.</span><br>
       <span class="lnk"><a href="https://arxiv.org/abs/2609.18946">paper</a></span>
     </li>
     <li>
-      <span class="title">CLIP-3D: Architecture-level Shift-left in 3D-IC Design.</span><br>
-      <span class="me">Shuo Ren</span>, et al.
-      <span class="venue">Preprint, 2026.</span><br>
-      <span class="lnk"><a href="https://arxiv.org/abs/2607.12788">paper</a></span>
-    </li>
-    <li>
-      <span class="title">Chiplet3D: Pin- and Thermal-Aware 3D Chiplet Floorplanning via Convolution-Embedded MILP.</span><br>
+      <span class="title">Chiplet3D: Performance- and Thermal-Aware Floorplanning for 3D Chiplet Design.</span><br>
       <span class="me">Shuo Ren</span>, et al.
       <span class="venue">Preprint, 2026.</span><br>
       <span class="lnk"><a href="https://arxiv.org/abs/2607.09742">paper</a></span>
@@ -472,7 +494,9 @@
 
   <div class="grp">Graduate</div>
   <div class="rows">
-    <div class="row"><div class="name">First Prize, <a href="https://www.iccconf.cn/">Chiplet Competition (3rd edition)</a><span class="sub">Shanghai</span></div><div class="yr">2026</div></div>
+    <div class="row"><div class="name">Most Popular Poster, IEEE ICCD 2026 Student Research Forum<span class="sub">IEEE International Conference on Computer Design · from 3D floorplanning algorithms to agentic chip optimization</span></div><div class="yr">2026</div></div>
+    <div class="row"><div class="name">First Prize, <a href="https://www.iccconf.cn/">Chiplet Competition (3rd edition)</a><span class="sub">Shanghai · agent-guided cross-layer chiplet optimization</span></div><div class="yr">2026</div></div>
+    <div class="row"><div class="name">Second Prize, Integrated Circuit EDA Design Elite Challenge<span class="sub">National final</span></div><div class="yr">2026</div></div>
     <div class="row"><div class="name">HKSTP Ideation Programme Grant (HKD 100,000)<span class="sub">Hong Kong Science and Technology Parks Corporation · Project BicroLabs.AI</span></div><div class="yr">2026</div></div>
     <div class="row"><div class="name">Global Social Impact Projects Scheme (G-SIPS) Grant<span class="sub">CUHK Office of Student Affairs · Team EYRA, an AI initiative for social good</span></div><div class="yr">2025 – 2026</div></div>
     <div class="row"><div class="name">Xiaomi MiMo Orbit Creator Incentive Program<span class="sub">Selected creator; awarded API token credits</span></div><div class="yr">2026</div></div>
@@ -538,7 +562,7 @@
 </main>
 
 <footer>
-  © 2026 Shuo Ren · Last updated November 2026
+  © 2026 Shuo Ren · Last updated December 2026
 </footer>
 
 </body>
