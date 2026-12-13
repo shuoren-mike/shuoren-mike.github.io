@@ -157,9 +157,6 @@
   .rows { display: block; }
   .row { display: grid; grid-template-columns: 1fr auto; column-gap: 24px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--line); }
   .row:last-child { border-bottom: none; }
-  .rows.skills .row { grid-template-columns: 150px 1fr; }
-  .rows.skills .k { font-weight: 600; color: var(--muted); font-size: 15px; }
-  .rows.skills .v { font-size: 15px; }
   .row .name { font-size: 15px; }
   .row .name strong { font-weight: 600; }
   .row .sub { display: block; color: var(--muted); font-size: 13.5px; margin-top: 1px; }
@@ -185,7 +182,7 @@
     .hero img.photo { width: 150px; height: 150px; }
     .hero h1 { font-size: 36px; }
     .cards, .two, .two-cols { grid-template-columns: 1fr; }
-    .row, .rows.skills .row { grid-template-columns: 1fr; row-gap: 2px; }
+    .row { grid-template-columns: 1fr; row-gap: 2px; }
     .row .yr { text-align: left; }
     .entry { grid-template-columns: 1fr; }
     nav ul { gap: 12px; }
@@ -529,16 +526,6 @@
   <div class="rows">
     <div class="row"><div class="name">Teaching Assistant, ENGG2440 Discrete Mathematics for Engineers<span class="sub">The Chinese University of Hong Kong</span></div><div class="yr">Fall 2024, Fall 2025</div></div>
     <div class="row"><div class="name">Teaching Assistant, CSCI1530 Computer Principles and Java Programming<span class="sub">The Chinese University of Hong Kong</span></div><div class="yr">Spring 2025</div></div>
-  </div>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section id="skills">
-  <h2>Technical Skills</h2>
-  <div class="rows skills">
-    <div class="row"><div class="k">Languages</div><div class="v">Python, C/C++, Java, SQL, MATLAB, Verilog</div></div>
-    <div class="row"><div class="k">EDA &amp; Systems</div><div class="v">End-to-end physical design with OpenROAD / ORFS, Innovus, static timing analysis, PPA optimization and local ECO repair, 3D-IC floorplanning and thermal-aware exploration (gem5, McPAT, CACTI, HotSpot), Linux, Git</div></div>
-    <div class="row"><div class="k">Agents &amp; ML</div><div class="v">AI-native development with Claude Code and Codex, multi-agent orchestration and tool use, structured tool APIs, Docker-based evaluation, verification feedback and automatic rollback, PyTorch</div></div>
   </div>
 </section>
 
